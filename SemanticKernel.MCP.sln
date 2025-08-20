@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C8D5274F-AC00-46C7-1F8D-E88E81087A52}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SemanticKernel.client.origin", "SemanticKernel.client.origin\SemanticKernel.client.origin.csproj", "{DA8C1A39-817D-06EF-A4FC-FEE706257CC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SemanticKernel.mcp-semantickernel", "SemanticKernel.mcp-semantickernel\SemanticKernel.mcp-semantickernel.csproj", "{E42916FF-6F51-06AF-E149-EFC80F7E7CA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA8C1A39-817D-06EF-A4FC-FEE706257CC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA8C1A39-817D-06EF-A4FC-FEE706257CC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA8C1A39-817D-06EF-A4FC-FEE706257CC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA8C1A39-817D-06EF-A4FC-FEE706257CC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E42916FF-6F51-06AF-E149-EFC80F7E7CA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E42916FF-6F51-06AF-E149-EFC80F7E7CA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E42916FF-6F51-06AF-E149-EFC80F7E7CA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E42916FF-6F51-06AF-E149-EFC80F7E7CA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72CA2E25-0282-467C-ACF0-5916D65777CD}
+	EndGlobalSection
+EndGlobal
